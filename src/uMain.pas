@@ -74,6 +74,8 @@ const
   MAX_LEDS = 30;                                         // höchstens so viele LEDs in Reihe
   MAX_STRINGS = 20;                                      // höchstens so viele Stränge parallel
   KOFI_URL = 'https://ko-fi.com/elospeed';               // Ko-fi-Seite von Elospeed
+  PRIVACY_URL_DE = 'https://elospeed.github.io/LedPreResistor/de/datenschutz.html'; // Datenschutz deutsch
+  PRIVACY_URL_EN = 'https://elospeed.github.io/LedPreResistor/privacy.html';        // Datenschutz englisch
 
 {==============================================================================
   HAUPTFENSTER
@@ -173,6 +175,8 @@ type
     procedure PaintKofiMouseLeave(Sender: TObject);
     { Symbol ⓘ: Fenster «Über LedPreResistor» }
     procedure AboutClick(Sender: TObject);
+    { Link «Datenschutz» im Info-Fenster: Datenschutzerklärung im Browser öffnen }
+    procedure PrivacyClick(Sender: TObject);
     { LED-Symbol oder F1: LED-Info im Browser öffnen }
     procedure LedInfoClick(Sender: TObject);
     { Knopf «Kopieren» oder Strg+Umschalt+C: CopyText in die Zwischenablage }
@@ -724,6 +728,7 @@ resourcestring
   rsLabelIPeak = 'Spitzenstrom';
   rsSchemBridgeAlt = 'oder 4 × %s';
   rsSchemNoRoom = 'Zu wenig Platz für den Schaltplan: Rechenweg zuklappen';
+  rsPrivacy = 'Datenschutz';
   rsAbout = 'LedPreResistor %s' + LineEnding + 'Vorwiderstand für LEDs berechnen.' + LineEnding + LineEnding +
     '© 2026 Elospeed – freie Software (MIT-Lizenz)' + LineEnding +
     'Neuauflage der Freeware «LED Pre-Resistor» von 2004.';
@@ -3270,6 +3275,7 @@ var
   F: TForm;                                              // das Info-Fenster
   Img: TImage;                                           // Programm-Symbol links
   L: TLabel;                                             // Text
+  P: TLabel;                                             // Link «Datenschutz»
   B: TButton;                                            // Knopf OK
 begin
   // dunkel wie das Hauptfenster (MessageDlg wäre hell); Masse für 96 dpi,
@@ -3297,6 +3303,14 @@ begin
     L.WordWrap := True;
     L.Font.Color := clrTextBright;
     L.Caption := Format(_(rsAbout), [APP_VER]);
+    P := TLabel.Create(F);
+    P.Parent := F;
+    P.SetBounds(88, 154, 200, 18);
+    P.Caption := _(rsPrivacy);
+    P.Font.Color := clrAccent;
+    P.Font.Style := [fsUnderline];
+    P.Cursor := crHandPoint;
+    P.OnClick := @PrivacyClick;
     B := TButton.Create(F);
     B.Parent := F;
     B.Caption := 'OK';
@@ -3313,6 +3327,20 @@ begin
   finally
     F.Free;
   end;
+end;
+
+{------------------------------------------------------------------------------
+  PrivacyClick
+------------------------------------------------------------------------------
+  Link «Datenschutz» im Info-Fenster: Datenschutzerklärung in der gewählten
+  Sprache im Standard-Browser öffnen (nach Sprachcode, nicht nach Text)
+------------------------------------------------------------------------------}
+procedure TFormMain.PrivacyClick(Sender: TObject);
+begin
+  if LangCode = 'en' then
+    OpenURL(PRIVACY_URL_EN)
+  else
+    OpenURL(PRIVACY_URL_DE);
 end;
 
 {------------------------------------------------------------------------------

@@ -167,7 +167,8 @@ sub { font-size: 75%; line-height: 0; vertical-align: -0.25em; }
 .dlg-title { padding: 8px 12px; border-bottom: 1px solid var(--border); font-size: 12px; color: var(--text); }
 .dlg-body { display: flex; gap: 20px; padding: 20px 20px 8px; }
 .dlg-text { white-space: pre-line; color: var(--bright); font-size: 13px; line-height: 1.4; }
-.dlg-foot { display: flex; justify-content: flex-end; padding: 8px 20px 16px; }
+.dlg-foot { display: flex; justify-content: flex-end; align-items: center; padding: 8px 20px 16px; }
+.dlg-link { margin-right: auto; margin-left: 68px; color: var(--accent, #5AA9FF); font-size: 13px; }
 .dlg-foot button { width: 84px; height: 28px; background: var(--deep); border: 1px solid var(--edit-border); color: var(--bright); }
 .tip { position: fixed; z-index: 20; background: #2B3138; color: var(--text); border: 1px solid var(--border); padding: 3px 7px; font-size: 11px;
   pointer-events: none; white-space: nowrap; }

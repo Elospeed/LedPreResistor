@@ -1423,5 +1423,9 @@ window.LPR_TEXTS = {
 "rsAOkSimple2": [
 "Flackert sichtbar (50 Hz) und leuchtet schwächer; für «Ohne Flackern» reicht die Trafospannung nicht",
 "Visible flicker (50 Hz) and dimmer; the AC voltage is not enough for «Flicker-free»"
+],
+"rsPrivacy": [
+"Datenschutz",
+"Privacy"
 ]
 };

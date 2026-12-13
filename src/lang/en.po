@@ -1369,3 +1369,7 @@ msgstr "Not enough room for the schematic: collapse the calculation steps"
 #: uMain.pas rsSchemBridgeAlt
 msgid "oder 4 × %s"
 msgstr "or 4 × %s"
+
+#: uMain.pas rsPrivacy
+msgid "Datenschutz"
+msgstr "Privacy"

@@ -17,4 +17,16 @@
     <loc>https://elospeed.github.io/LedPreResistor/app/</loc>
     <lastmod>2026-11-19</lastmod>
   </url>
+  <url>
+    <loc>https://elospeed.github.io/LedPreResistor/privacy.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elospeed.github.io/LedPreResistor/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elospeed.github.io/LedPreResistor/de/datenschutz.html"/>
+  </url>
+  <url>
+    <loc>https://elospeed.github.io/LedPreResistor/de/datenschutz.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elospeed.github.io/LedPreResistor/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elospeed.github.io/LedPreResistor/de/datenschutz.html"/>
+  </url>
 </urlset>

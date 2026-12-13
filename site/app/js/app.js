@@ -1346,6 +1346,8 @@
   function aboutClick() {
     $('aboutTitle').textContent = _('rsTipAbout');
     $('aboutText').textContent = fmt(_('rsAbout'), APP_VER);
+    $('aboutPrivacy').textContent = _('rsPrivacy');
+    $('aboutPrivacy').href = lang === 'en' ? '../privacy.html' : '../de/datenschutz.html';
     $('about').hidden = false;
     $('aboutOk').focus();
   }
