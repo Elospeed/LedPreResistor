@@ -181,7 +181,27 @@
   </div>
 </section>
 
-<section id="how" class="alt">
+<section id="ac-supply" class="alt">
+  <div class="wrap split">
+    <div>
+      <h2>LEDs on a model railway transformer</h2>
+      <p class="sub" style="margin-bottom:0">Since version 2.7: the «AC supply» tab calculates LEDs on AC, for example on the lighting output of a model railway transformer with 16 V~.</p>
+      <ul class="ticks">
+        <li><strong>Simple:</strong> series resistor and a protection diode anti-parallel to the LEDs; the resistor is sized for the peak current, showing peak and average values</li>
+        <li><strong>Flicker-free:</strong> bridge rectifier and capacitor, sized so the LED current hardly ripples, with a reserve on the voltage rating</li>
+        <li>Schematic with transformer, protection diode or rectifier (four diodes as a diamond) and capacitor, with polarity</li>
+        <li>Limits up to 42 V~ and 1 A, with a clear message when the voltage is not enough</li>
+        <li>The LED info explains what to watch out for, also on a digital track</li>
+      </ul>
+    </div>
+    <figure class="shot">
+      <div class="bar"><img src="img/icon-32.png" alt=""><span>LedPreResistor · Elospeed 2.7</span><i class="min"></i><i class="max"></i><i class="cls"></i></div>
+      <img src="img/ledpreresistor-ac-en.png" width="900" height="842" alt="LedPreResistor AC supply tab: flicker-free with capacitor, 16 V~ from the transformer, two white LEDs in series, 820 ohm, 16.86 mA, B80C1500 rectifier drawn as a diamond of four diodes, 100 µF / 35 V capacitor, schematic and calculation steps" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="how">
   <div class="wrap">
     <h2>How it works</h2>
     <p class="sub">Three steps from the datasheet to the right resistor.</p>
@@ -202,7 +222,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap split">
     <div>
       <h2>Learn while you calculate</h2>
@@ -223,7 +243,7 @@
   </div>
 </section>
 
-<section id="faq" class="alt">
+<section id="faq">
   <div class="wrap">
     <h2>Questions and answers</h2>
     <details>
@@ -265,7 +285,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap" style="text-align:center">
     <h2>Ready for your next LED project?</h2>
     <p class="sub" style="margin:0 auto 26px">Download it for Windows or Linux, unpack it and start calculating.</p>
